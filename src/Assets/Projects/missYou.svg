@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0A0C"/>
+      <stop offset="50%" stop-color="#171024"/>
+      <stop offset="100%" stop-color="#0A0A0C"/>
+    </linearGradient>
+    <linearGradient id="rose" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B76E79"/>
+      <stop offset="100%" stop-color="#E5A9B4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="140" cy="95" r="2.5" fill="#E5A9B4" opacity="0.6"/>
+  <circle cx="670" cy="110" r="3" fill="#B76E79" opacity="0.7"/>
+  <circle cx="620" cy="360" r="2" fill="#E5A9B4" opacity="0.5"/>
+  <circle cx="190" cy="340" r="2.5" fill="#B76E79" opacity="0.6"/>
+  <rect x="90" y="65" width="620" height="320" rx="20" fill="#14111D" stroke="#B76E79" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M400 245 C400 245 345 205 345 168 C345 148 361 134 379 134 C390 134 396 140 400 147 C404 140 410 134 421 134 C439 134 455 148 455 168 C455 205 400 245 400 245 Z" fill="url(#rose)" opacity="0.9"/>
+  <text x="400" y="295" text-anchor="middle" fill="#F8E8EB" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="1.5">Miss You — Interactive Web App</text>
+  <text x="400" y="330" text-anchor="middle" fill="#B76E79" font-family="Segoe UI, Arial, sans-serif" font-size="15">Next.js · React 19 · Supabase RLS · A* Puzzle · Web Audio API</text>
+</svg>

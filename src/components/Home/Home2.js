@@ -19,19 +19,28 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I fell in love with programming and I have at least learnt
-              something, I think… 🤷‍♂️
+              I'm a Front-End Lead and Senior Developer with{" "}
+              <b className="purple">5.8+ years</b> of experience architecting
+              high-performance enterprise web applications and shipping
+              end-to-end products.
               <br />
-              <br />I am fluent in classics like
+              <br />I specialize in
               <i>
-                <b className="purple"> Javascript and React. </b>
+                <b className="purple">
+                  {" "}
+                  React.js, Next.js (13–15), TypeScript, and Redux Toolkit.{" "}
+                </b>
               </i>
               <br />
               <br />
-              My field of Interest's are building new &nbsp;
+              My focus areas include building scalable{" "}
               <i>
-                <b className="purple">Web Technologies and Products </b>
+                <b className="purple">
+                  Financial & Market Analytics Dashboards, Interactive Web
+                  Editors, and AI-Powered Tools{" "}
+                </b>
               </i>
+              backed by Docker, Kubernetes, and modern cloud workflows.
               <br />
               <br />
             </p>
@@ -53,7 +62,7 @@ function Home2() {
                 <a
                   href="https://github.com/SagarVakharia"
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="icon-colour  home-social-icons"
                 >
                   <AiFillGithub />
@@ -63,7 +72,7 @@ function Home2() {
                 <a
                   href="https://twitter.com/sagarvakharia2"
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="icon-colour  home-social-icons"
                 >
                   <AiOutlineTwitter />
@@ -73,7 +82,7 @@ function Home2() {
                 <a
                   href="https://www.linkedin.com/in/sagar-vakharia-869a4b16a/"
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="icon-colour  home-social-icons"
                 >
                   <FaLinkedinIn />
@@ -83,7 +92,7 @@ function Home2() {
                 <a
                   href="https://www.instagram.com/sagar_vakharia_/"
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="icon-colour home-social-icons"
                 >
                   <AiFillInstagram />

@@ -8,21 +8,22 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hi Everyone,
-            <br /> I am <span className="purple">Sagar Vakharia </span>
-            from <span className="purple"> Nagpur, India.</span>
+            Hi Everyone, I am <span className="purple">Sagar Vakharia </span>
+            from <span className="purple"> Pune, India.</span>
             <br />
-            Front-end developer with a focus on React development, currently
-            contributing my expertise from{" "}
-            <span className="purple">April 2021 onwards</span>. With{" "}
-            <span className="purple">3years </span> of experience in React JS.
-            My passion lies in crafting seamless and visually appealing UI ,
-            translating design concepts into interactive and responsive web
-            applications I have successfully analyzed, designed, developed, and
-            implemented various UI, webparts and adaptive cards.
+            I am a <span className="purple">Front-End Lead & Senior Developer</span>{" "}
+            with <span className="purple">5.8+ years</span> of experience
+            architecting enterprise web applications, currently at{" "}
+            <span className="purple">Infosys (Client: Cummins Inc.)</span> and
+            previously at <span className="purple">Accenture</span>.
             <br />
-            I am passionate about leveraging technology to drive efficiency and
-            innovation in the ever-evolving world of React development.
+            <br />
+            I hold a B.E. from{" "}
+            <span className="purple">
+              Ramdeobaba College of Engineering and Management, Nagpur
+            </span>{" "}
+            and love building end-to-end products—from Indian market analytics
+            dashboards and browser-based WYSIWYG PDF editors to AI assistants.
             <br />
             <br />
             Apart from coding, some other activities that I love to do!

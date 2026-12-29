@@ -6,6 +6,8 @@ import About from "./components/About/About";
 import Projects from "./components/Projects/Projects";
 import Footer from "./components/Footer";
 import Resume from "./components/Resume/ResumeNew";
+import PrivacyPolicy from "./components/Legal/PrivacyPolicy";
+import SecurityPolicy from "./components/Legal/SecurityPolicy";
 import {
   BrowserRouter as Router,
   Route,
@@ -39,6 +41,8 @@ function App() {
           <Route path="/project" element={<Projects />} />
           <Route path="/about" element={<About />} />
           <Route path="/resume" element={<Resume />} />
+          <Route path="/privacy" element={<PrivacyPolicy />} />
+          <Route path="/security" element={<SecurityPolicy />} />
           <Route path="*" element={<Navigate to="/"/>} />
         </Routes>
         <Footer />
